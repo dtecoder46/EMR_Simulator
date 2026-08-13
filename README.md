@@ -19,4 +19,5 @@ A repo that creates a random, simplified Electronic Medical Record or EMR and al
 	1. https://fakerjs.dev/api/
 1. Python sqlite3
 	1. https://www.w3schools.com/python/ref_module_sqlite3.asp
-	1. https://docs.python.org/3/library/sqlite3.html	
+	1. https://docs.python.org/3/library/sqlite3.html
+1. SQL: https://www.w3schools.com/sql/default.asp	
